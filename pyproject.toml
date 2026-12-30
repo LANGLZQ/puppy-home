@@ -1,0 +1,6 @@
+[project]
+name = "puppy-home"
+version = "1.0.0"
+description = "小狗智能家居：设备/房间/状态/自动化/场景/历史，支持真实 HTTP 设备对接与演示模式（无广告）"
+requires-python = ">=3.9"
+dependencies = []
